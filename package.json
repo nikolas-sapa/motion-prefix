@@ -1,0 +1,13 @@
+{
+  "name": "motion-prefix",
+  "version": "0.1.0",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.9.0"
+  },
+  "scripts": {
+    "test": "node --test",
+    "study": "node study.mjs data/oscillator-seeded.capture.json"
+  }
+}
